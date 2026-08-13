@@ -1,0 +1,16 @@
+{
+  "name": "pm-workflow",
+  "owner": {
+    "name": "Alex Zaraos",
+    "email": "zvalejandro@gmail.com",
+    "url": "https://github.com/zvalejandro"
+  },
+  "plugins": [
+    {
+      "name": "pm",
+      "source": "./",
+      "description": "Claude Code plugin to generate Product Requirements Documents (PRDs)",
+      "version": "0.1.0"
+    }
+  ]
+}

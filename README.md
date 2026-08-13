@@ -2,19 +2,47 @@
 
 Claude Code plugin to generate Product Requirements Documents (PRDs)
 
-## Installation
+## Instalacion
 
-### Option 1: Clone and Enable
+### Para el equipo (repo publicado en GitHub)
 
+Cada persona del equipo corre esto una sola vez en su maquina:
+
+Agregar el marketplace
 ```bash
-git clone https://github.com/zvalejandro/pm-workflow ~/.claude/plugins/pm-workflow
+claude plugin marketplace add zvalejandro/pm-workflow
 ```
 
-Then enable in Claude Code settings or via `/plugins enable pm-workflow`.
+Instalar el plugin
+```bash
+claude plugin install pm@pm-workflow
+```
 
-### Option 2: Add to Project
+Los comandos `/pm:start`, `/pm:prd`, etc quedan disponibles despues de instalar.
 
-Clone into your project directory and reference in your Claude Code settings.
+### Actualizar cuando hay cambios nuevos
+
+Cuando alguien hace push de cambios al repo, cada persona necesita refrescar su copia local:
+```bash
+claude plugin marketplace update pm-workflow
+claude plugin update pm@pm-workflow
+```
+
+Si `claude plugin update` no existe en tu version de Claude Code, como alternativa:
+```bash
+claude plugin uninstall pm@pm-workflow
+claude plugin install pm@pm-workflow
+```
+
+### Desarrollo local (antes de hacer push)
+
+Para probar cambios sin publicarlos todavia, apunta el marketplace a tu carpeta local:
+```bash
+claude plugin marketplace add /../pm-workflow
+claude plugin install pm@pm-workflow
+```
+
+Flujo de trabajo: edita los archivos en el repo clonado (`commands/`, `resources/`), nunca en `~/.claude/plugins` directamente (esa carpeta es la copia instalada, no la fuente). Cuando quede bien, haz commit y push a GitHub, y avisa al equipo para que corran el update.
 
 ## Commands
 

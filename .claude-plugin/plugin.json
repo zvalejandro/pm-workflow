@@ -1,0 +1,14 @@
+{
+  "name": "pm",
+  "displayName": "PM Workflow",
+  "version": "0.1.0",
+  "description": "Claude Code plugin to generate Product Requirements Documents (PRDs)",
+  "author": {
+    "name": "Alex Zaraos",
+    "email": "zvalejandro@gmail.com",
+    "url": "https://github.com/zvalejandro"
+  },
+  "repository": "https://github.com/zvalejandro/pm-workflow",
+  "license": "MIT",
+  "commands": ["./commands/"]
+}
